@@ -4,7 +4,7 @@ Warning AI slop (yes i use ai)
 ```
 
 
-A modernized, security-audited rewrite of [Wlenk/Phigros-Autoplay-Script](https://github.com/Wlenk/Phigros-Autoplay-Script) (originally based on Phisap [https://github.com/kvarenzn/phisap]) for **Python 3.10+**, **scrcpy v2/v3/v4/v5** (with legacy v1.x fallback), and modern **Phigros 3.x** APKs.
+A modernized, security-audited rewrite of [Wlenk/Phigros-Autoplay-Script](https://github.com/Wlenk/Phigros-Autoplay-Script) (originally based on Phisap [https://github.com/kvarenzn/phisap]) for **Python 3.10+**, **scrcpy v2/v3/v4/v5** (with legacy v1.x fallback), and modern **Phigros 4.x** APKs.
 
 It basically just updated version to fit my own device. More like Phigros Autoplay Script V2.0
 
@@ -45,6 +45,8 @@ python main.py
    - **Manual Sync (Recommended)**: Start the song on your phone, click **Start**, then press **Space** (or click **Trigger Now**) right as the first note reaches the judgment line.
    - **Delay Sync**: Start the song, pause it, click **Start** (the script taps screen center to unpause and waits `Delay` seconds).
    - While playing, use the spinbox (or `Up`/`Down` arrow keys) to nudge timing live in `±10 ms` increments.
+
+Note: You can use https://swordalt.github.io/phigros-chart-downloader/ to download json chart. I've try it but, dyor. And its not always works, sometimes it just threw out. 
 
 ## Running Tests
 
