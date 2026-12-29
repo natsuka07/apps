@@ -1,6 +1,6 @@
 # Phigros Autoplay Script (v2.0 — Modernized)
 
-A modernized, security-audited rewrite of [Wlenk/Phigros-Autoplay-Script](https://github.com/Wlenk/Phigros-Autoplay-Script) (originally based on Phisap) for **Python 3.10+**, **scrcpy v2/v3/v4/v5** (with legacy v1.x fallback), and modern **Phigros 3.x** APKs.
+A modernized, security-audited rewrite of [Wlenk/Phigros-Autoplay-Script](https://github.com/Wlenk/Phigros-Autoplay-Script) (originally based on Phisap [https://github.com/kvarenzn/phisap]) for **Python 3.10+**, **scrcpy v2/v3/v4/v5** (with legacy v1.x fallback), and modern **Phigros 3.x** APKs.
 
 ## What's New in v2.0
 
