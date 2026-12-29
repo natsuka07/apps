@@ -1,4 +1,4 @@
-# Phigros Autoplay Script (v2.0)
+# AutoPlay Phigros Script
 ```bash
 Warning AI slop (yes i use ai)
 ```
@@ -6,7 +6,7 @@ Warning AI slop (yes i use ai)
 
 A modernized, security-audited rewrite of [Wlenk/Phigros-Autoplay-Script](https://github.com/Wlenk/Phigros-Autoplay-Script) (originally based on Phisap [https://github.com/kvarenzn/phisap]) for **Python 3.10+**, **scrcpy v2/v3/v4/v5** (with legacy v1.x fallback), and modern **Phigros 3.x** APKs.
 
-It basically just updated version to fit my own device.
+It basically just updated version to fit my own device. More like Phigros Autoplay Script V2.0
 
 ## What's New in v2.0
 
