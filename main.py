@@ -353,6 +353,10 @@ class App(ttk.Frame):
 
         idx = 0
         total = len(schedule)
+
+        print(f"[debug] device={ctl.device_size} frames={total} first={schedule[0][0]}ms last={schedule[-1][0]}ms")
+        print(f"[debug] first 3 events: {schedule[:3]}")
+        
         try:
             while self.running and idx < total:
                 self.update()

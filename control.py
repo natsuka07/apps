@@ -108,6 +108,11 @@ class DeviceController:
         if push_server:
             self._adb("push", str(server_file), "/data/local/tmp/scrcpy-server.jar")
 
+        try:
+            self._adb("shell", "pkill", "-f", "com.genymobile.scrcpy.Server")
+        except subprocess.CalledProcessError:
+            pass
+
         self._adb("reverse", "localabstract:scrcpy", f"tcp:{port}")
 
         listener = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
